@@ -61,7 +61,7 @@ Write Thread: Waits for user keyboard input (input()) without freezing the UI, a
 
 ---
 
-## 🖥️ Sample Output
+##Sample Output
 
 To test the application, run the server first, then open multiple terminal windows to run the clients.
 
@@ -111,7 +111,7 @@ Alice: Smoothly!
 
 ---
 
-## 📊 Logic Flow Diagram
+## Logic Flow Diagram
 
 To visualize how the data moves between your `server.py` and `client.py`, refer to this flow:
 
